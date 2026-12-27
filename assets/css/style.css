@@ -5,6 +5,7 @@ body, html {
 }
 ul { list-style: none; padding-left: 5px; }
 a { color:blue; text-decoration: none;}
+
 .bar {
     background-color: #f9f9fb;
     padding:15px;
@@ -33,6 +34,75 @@ a { color:blue; text-decoration: none;}
 .sidebar {
     border-right: solid 1px #cdcdcd;
 }
-figure {
+.figure {
     text-align: center;
+}
+
+.search {
+    display: flex;
+    gap: 5px;
+    margin-left: auto;
+    padding-right: 0;
+}
+
+.search input {
+    width: 13.5rem;
+}
+
+.header-nav {
+    display: flex;
+    gap: 5px;
+}
+
+.logo {
+    padding-left: 15px;
+}
+
+.header {
+    display: flex;
+    padding: 10px 15px;
+    gap: 20px;
+    align-items: center;
+}
+
+.capitulos {
+    display: block;
+}
+
+.capitulos hr {
+    width: 100%;
+    margin: 4px 0 15px;
+    border: none;
+    border-top: 1px solid #000000
+}
+
+.capitulos h2 {
+    margin: 20px 0 0;
+    clear: both; /*faz o h2 não ocupar nenhum espaço ao lado de nenhum elemento á esquerda ou direita */
+}
+
+.capitulos img {
+    max-width: 200px;
+    height: auto;
+}
+
+.capitulos h2 + img { /*o + simboliza o combinador de "irmão adjacente" significa: 
+    1 - Selecione o h2 de capitulos; 
+    2- esse h2 deve ter um img logo após ele; 
+    3 - aplique o estilo nesse img*/
+    float: left; /*faz a imagem "flutuar" a esquerda*/
+    margin: 0 16px 12px 0;
+}
+
+.capitulos h2 + img + p { /*seleciona um p que esteja imediatamente após uma img que está imediatamente
+    após um h2, aplica o estilo no p*/
+    margin: 0;
+    overflow: hidden; /*esconde conteúdo que ultrapasse os limites do parágrafo;
+faz o parágrafo se comportar como um contexto de formatação de bloco*/
+}
+
+.ver-tbm {
+    display: block;
+    clear: both;
+    width: 100%;
 }
